@@ -8,7 +8,7 @@ from streamlit_folium import st_folium
 from scipy.signal import butter, filtfilt
 
 # ------------------------------------------------------------------
-BASE_URL = ""
+BASE_URL = "https://raw.githubusercontent.com/Elmo-oamk/Matematiikka-fysiikka-loppuprojekti-elmo/refs/heads/main/"
 ACC_FILE = BASE_URL + "Accelerometer.csv"
 LOC_FILE = BASE_URL + "Location.csv"
 
